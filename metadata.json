@@ -1,0 +1,6 @@
+{
+  "name": "NotiBac",
+  "description": "Secure local notification backup and management vault with modern cyberpunk AMOLED UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
